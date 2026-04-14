@@ -1,0 +1,43 @@
+.slareporttrego-wrap {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.slareporttrego-hero {
+    border: 0;
+    background: linear-gradient(135deg, #f8fafc 0%, #eef5ff 100%);
+}
+
+.slareporttrego-title {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1f2a37;
+}
+
+.slareporttrego-subtitle {
+    margin-top: 0.35rem;
+    margin-bottom: 0;
+    color: #4b5563;
+    font-size: 0.95rem;
+}
+
+.slareporttrego-note {
+    color: #4b5563;
+    font-size: 0.9rem;
+}
+
+.slareporttrego-generate {
+    min-width: 150px;
+}
+
+@media (max-width: 768px) {
+    .slareporttrego-title {
+        font-size: 1.2rem;
+    }
+
+    .slareporttrego-subtitle {
+        font-size: 0.9rem;
+    }
+}
+
