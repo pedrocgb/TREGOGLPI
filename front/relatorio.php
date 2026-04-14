@@ -65,7 +65,7 @@ echo "      <div class='card h-100'>";
 echo "        <div class='card-header'><strong>SLA Report</strong></div>";
 echo "        <div class='card-body'>";
 echo "          <form method='post' action='" . $web_dir . "/front/export.php'>";
-echo                Html::hidden('_glpi_csrf_token', ['value' => Session::getNewCSRFToken()]);
+echo                Html::hidden('_glpi_csrf_token', ['value' => Session::getNewCSRFToken(true)]);
 echo "            <div class='row g-3'>";
 echo "              <div class='col-12'>";
 echo "                <label class='form-label' for='titulo'>Título</label>";
@@ -106,7 +106,7 @@ echo "        <div class='card-header'><strong>Jornada por Grupo</strong></div>"
 echo "        <div class='card-body'>";
 echo "          <p class='slareporttrego-note'>Defina o calendário útil por grupo. O prazo de 1 hora útil será pausado fora do horário do calendário.</p>";
 echo "          <form method='post' action='" . $page_url . "' class='mb-3'>";
-echo                Html::hidden('_glpi_csrf_token', ['value' => Session::getNewCSRFToken()]);
+echo                Html::hidden('_glpi_csrf_token', ['value' => Session::getNewCSRFToken(true)]);
 echo "            <div class='row g-2'>";
 echo "              <div class='col-12'>";
 echo "                <label class='form-label' for='groups_id_cfg'>Grupo</label>";
