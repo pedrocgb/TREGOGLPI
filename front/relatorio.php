@@ -18,8 +18,6 @@ $web_dir = Plugin::getWebDir('slareporttrego');
 $page_url = $web_dir . '/front/relatorio.php';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['salvar_calendario'])) {
-    Session::checkCSRF($_POST);
-
     $group_id = (int) ($_POST['groups_id_cfg'] ?? 0);
     $calendar_id = (int) ($_POST['calendars_id_cfg'] ?? 0);
 

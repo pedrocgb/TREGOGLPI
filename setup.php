@@ -32,7 +32,7 @@
  */
 
 /** @phpstan-ignore theCodingMachineSafe.function (safe to assume this isn't already defined) */
-define('PLUGIN_SLAREPORTTREGO_VERSION', '0.3.0');
+define('PLUGIN_SLAREPORTTREGO_VERSION', '0.7.0');
 
 // Minimal GLPI version, inclusive
 /** @phpstan-ignore theCodingMachineSafe.function (safe to assume this isn't already defined) */
@@ -54,7 +54,7 @@ function plugin_init_slareporttrego(): void
     global $PLUGIN_HOOKS;
 
     $PLUGIN_HOOKS[\Glpi\Plugin\Hooks::CSRF_COMPLIANT]['slareporttrego'] = true;
-    $PLUGIN_HOOKS[\Glpi\Plugin\Hooks::MENU_TOADD]['slareporttrego'] = [
+    $PLUGIN_HOOKS['menu_toadd']['slareporttrego'] = [
         'tools' => ['PluginSlareporttregoRelatorio'],
     ];
     $PLUGIN_HOOKS[\Glpi\Plugin\Hooks::ITEM_ADD]['slareporttrego']['Group_Ticket'] = 'plugin_slareporttrego_on_item_add';

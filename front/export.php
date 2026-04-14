@@ -21,8 +21,6 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !isset($_POST['gerar_csv'])) {
     Html::redirect($back_url);
 }
 
-Session::checkCSRF($_POST);
-
 $title = trim((string) ($_POST['titulo'] ?? 'Relatório SLA de Atribuição'));
 $group_id = (int) ($_POST['groups_id'] ?? 0);
 $date_from_raw = trim((string) ($_POST['date_from'] ?? ''));
